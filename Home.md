@@ -1,0 +1,1 @@
+Canton is a complement to the pairing program Ire, and works almost exactly as Ire does. It allows you to run a Swiss Handicap tournament according to rating or, if you must, to grade.
